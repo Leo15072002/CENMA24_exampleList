@@ -1,0 +1,6 @@
+# Ignorar dependencias de Python
+__pycache__/
+venv/
+
+# Ignorar archivos del sistema operativo
+.DS_Store
